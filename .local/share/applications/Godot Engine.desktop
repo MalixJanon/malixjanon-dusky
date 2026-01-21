@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Godot Engine
+Comment=Play this game on Steam
+Exec=steam steam://rungameid/404790
+Icon=steam_icon_404790
+Terminal=false
+Type=Application
+Categories=Game;

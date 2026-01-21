@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Affinity Affinity
+Comment=A powerful affinity software.
+Icon=/home/janon/.local/share/icons/Affinity.svg
+Path=/home/janon/.AffinityLinux
+Exec=env WINEPREFIX=/home/janon/.AffinityLinux DXVK_ASYNC=0 DXVK_CONFIG="d3d9.deferSurfaceCreation = True; d3d9.shaderModel = 1"  /home/janon/.AffinityLinux/ElementalWarriorWine/bin/wine "/home/janon/.AffinityLinux/drive_c/Program Files/Affinity/Affinity/Affinity.exe"
+Terminal=false
+Type=Application
+Categories=Graphics;
+StartupNotify=true
+StartupWMClass=affinity.exe

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=eDEX-UI
+Exec=/home/janon/contained_apps/edex-ui/eDEX-UI-Linux-x86_64.AppImage
+Type=Application
+Categories=Office;Utility;Development
+StartupNotify=false
+Terminal=false
+Keywords=Editor;Terminal
+Icon=
+Comment=
+Path=

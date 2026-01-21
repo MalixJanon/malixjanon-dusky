@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Monitor Wizard
+GenericName=Display Configuration
+Comment=Configure Hyprland monitors, resolution, and scaling
+<<<<<<< Updated upstream
+Exec=uwsm-app -- kitty --class monitor_tui.sh -e /home/janon/user_scripts/hypr/tui_monitor.sh
+=======
+Exec=uwsm-app -- kitty --class monitor_tui.sh -e /home/janon/user_scripts/hypr/monitor_tui.sh
+>>>>>>> Stashed changes
+Icon=preferences-desktop-display
+Terminal=false
+Categories=Settings;Hardware;System;
+Keywords=display;screen;monitor;resolution;scale;
